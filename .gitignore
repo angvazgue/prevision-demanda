@@ -1,0 +1,9 @@
+/.venv
+/00_calentamiento.ipynb
+/01_descarga.ipynb
+/02_exploración.ipynb
+/datos
+/demanda_limpia.csv
+/demanda_peninsular_horaria.csv
+/radiacion.csv
+/temperatura.csv
